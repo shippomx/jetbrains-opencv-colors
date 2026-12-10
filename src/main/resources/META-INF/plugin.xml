@@ -1,0 +1,12 @@
+<idea-plugin require-restart="true">
+    <id>opencv.colors.clion</id>
+    <name>OpenCV Colors</name>
+    <version>1.1.0</version>
+    <vendor>OpenCV Colors</vendor>
+    <description>Preview and edit literal OpenCV colors and HSV thresholds in C and C++.</description>
+    <idea-version since-build="261" until-build="261.*"/>
+    <depends>com.intellij.modules.clion</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <editorFactoryListener implementation="opencv.colors.ColorEditorListener"/>
+    </extensions>
+</idea-plugin>
